@@ -58,7 +58,8 @@ WHERE disponibilidade = 'aberta';
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pinkkk683&layout=compact&langs_count=8&bg_color=0D0A24&title_color=FF2E93&text_color=E6EDF3&border_color=7B2FF7" alt="Linguagens mais usadas" height="170" />
+<img src="assets/chips-habilidades.svg" alt="Power BI, SQL, DAX, Python, Excel"/>
+username=pinkkk683&layout=compact&langs_count=8&bg_color=0D0A24&title_color=FF2E93&text_color=E6EDF3&border_color=7B2FF7" alt="Linguagens mais usadas" height="170" />
 
 <br><br>
 
