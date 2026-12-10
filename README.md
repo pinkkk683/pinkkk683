@@ -59,7 +59,7 @@ WHERE disponibilidade = 'aberta';
 <div align="center">
 
 <img src="assets/chips-habilidades.svg" alt="Power BI, SQL, DAX, Python, Excel"/>
-height="170" />
+
 
 <br><br>
 
