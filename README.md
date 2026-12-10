@@ -45,9 +45,9 @@ WHERE disponibilidade = 'aberta';
       <img src="assets/chips-olist.svg" alt="Power BI, SQL, DAX, Python" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/pinkkk683/Inquilinos_control">Gestão de Inquilinos</a></h3>
-      <p>Sistema web com banco de dados, consultas SQL, autenticação e relatórios financeiros.</p>
-      <img src="assets/chips-inquilinos.svg" alt="Python, Flask, SQLite" />
+      <h3><a href="https://github.com/pinkkk683/BI_Prefeitura">Orçamento da Prefeitura de SP</a></h3>
+      <p>Dashboard em Power BI com a execução orçamentária da cidade (2003 a 2026), com Power Query, modelo em estrela e DAX. Mostra para onde vai o dinheiro e quais órgãos menos executam o orçamento.</p>
+      <img src="assets/chips-prefeitura.svg" alt="Power BI, Power Query, DAX" />
     </td>
   </tr>
 </table>
